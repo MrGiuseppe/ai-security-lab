@@ -1,15 +1,17 @@
-# ia-seguridad-lab
+# ai-security-lab
 
-Bitácora personal, laboratorios y desarrollo evolutivo enfocado en **Ingeniería de Inteligencia Artificial y Seguridad Adversarial**. Este repositorio documenta un aprendizaje riguroso desde los fundamentos matemáticos y las dimensiones de los tensores hasta la explotación, interpretabilidad y defensa de modelos de lenguaje en producción.
+Personal engineering log, labs, and evolutionary development focused on **Artificial Intelligence Engineering & Adversarial AI Security**. This repository documents a first-principles learning path: from mathematical foundations and tensor shape auditing to exploitation, interpretability, and defense of production language models.
 
-## Estructura del Repositorio
+## Core Philosophy
+- **Zero Black Boxes:** Understand the exact tensor shapes, linear algebra, and calculus before using high-level libraries.
+- **Paper-to-Code Verification:** Every mathematical mechanism is verified by hand on small matrices before being translated into `mini_model.py`.
+- **Single Evolving Model:** One codebase grows across all 12 modules—from a 4-token Bigram model into a Micro-GPT with Causal Self-Attention, RAG, Function Calling, and Security Guardrails.
+- **Radical Transparency:** Real debugging logs and conceptual mistakes are tracked openly in `ERRORS.md` and recycled into module exams.
 
-- `PROGRESO.md`: Hoja de ruta oficial y estado actual de los 12 módulos de estudio.
-- `ERRORES.md`: Registro histórico de bugs, fallos de cálculo y causas raíz para evitar recaer en ellos.
-- `mini_modelo/`: Código fuente acumulativo del **Mini-Modelo Evolutivo** en Python y PyTorch puro (sin cajas negras).
-- `cuaderno_verificaciones/`: Ejercicios numéricos resueltos a mano y trazados de tensores.
-- `examenes/`: Evaluaciones prácticas integradoras al cierre de cada módulo.
-- `papers/`: Notas técnicas de disección de papers relevantes.
+## Repository Structure
 
----
-*Construido bajo una metodología basada en primeros principios y verificación rigurosa.*
+- **`PROGRESS.md`**: Official 12-module roadmap and current study status.
+- **`ERRORS.md`**: Historical log of confirmed bugs, calculation mistakes, and root causes for debugging and review.
+- **`mini_model/`**: Cumulative source code for the Evolutionary Mini-Model in pure Python and PyTorch (no hidden abstractions).
+- **`exams/`**: Practical end-of-module integration exams.
+- **`papers/`**: 1-page technical notes on paper dissections and small-scale replications (starting at Module 5).

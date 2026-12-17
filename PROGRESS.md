@@ -20,13 +20,13 @@
 - [ ] **Module 12:** Offensive & Defensive AI Security
 
 ## Active Module Detail — Module 1
-- [ ] Scalars, vectors, matrices, and tensors (`Scalars`, `Vectors`, `Matrices`, `Tensors`) — *Hand verification & diagnostic completed; Python code pending*
-- [ ] Tensor rank, shape, and broadcasting (`Tensor Rank`, `Shape`, `Broadcasting`)
-- [ ] Dot product, outer product, and Hadamard product (`Dot Product`, `Outer Product`, `Hadamard Product`)
+- [ ] Scalars, vectors, matrices, and tensors — *Hand verification & diagnostic completed; Python code pending*
+- [ ] Tensor rank, shape, and broadcasting
+- [ ] Dot product, outer product, and Hadamard product
 - [ ] General matrix multiplication (`GEMM`)
 - [ ] Vector norms ($L_1$, $L_2$, $L_\infty$)
 - [ ] Distance and similarity metrics (Cosine, Euclidean, Manhattan)
-- [ ] Eigenvalues and eigenvectors (`Eigenvalues & Eigenvectors`)
+- [ ] Eigenvalues and eigenvectors
 - [ ] Singular value decomposition (`SVD`)
 - [ ] Principal component analysis (`PCA`)
 - [ ] Partial derivatives, gradient, Jacobian, and Hessian
